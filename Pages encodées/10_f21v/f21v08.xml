@@ -24,13 +24,13 @@
             <graphic
                 url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f48/1035,2532,2558,1139/full/0/default.jpg"/>
             <zone xml:id="f21v08_i_metamark01" points="1579,309 1496,383 1652,383"/>
-            <zone xml:id="f21v08_i_et" points="1574,192 1544,296 1648,283 1683,209"/>
+            <zone xml:id="f21v08_i_et" points="1574,192 1544,296 1648,283 1683,209"/>
             <zone xml:id="f21v08_i_chef_sur" points="2339,248 2339,322 2548,313 2535,240"/>
             <zone xml:id="f21v08_i_au_Sienois" points="2087,187 2105,274 2552,253 2518,157"/>
             <zone xml:id="f21v08_i_toute_sur" points="39,444 39,540 1496,457 1487,370"/>
             <zone xml:id="f21v08_i_mesme" points="587,496 583,605 874,583 879,474"/>
             <zone xml:id="f21v08_i_au_et" points="1100,474 1100,574 1813,526 1805,418"/>
-            <zone xml:id="f21v08_i_que_auoient" points="1531,674 2457,640 2470,735 1531,818"/>
+            <zone xml:id="f21v08_i_que_auoient" points="1531,674 2457,640 2470,735 1531,818"/>
             <zone xml:id="f21v08_i_par_espaignols" points="492,974 465,1140 1452,1057 1461,918"/>
         </surface>
         <surface>

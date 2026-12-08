@@ -26,7 +26,7 @@
             <zone xml:id="f21v09_i_et" points="1100,665 1074,756 1218,721 1218,652"/>
             <zone xml:id="f21v09_i_sr" points="1352,1052 1265,1143 1300,1152 1405,1060"/>
             <zone xml:id="f21v09_i_metamark01" points="1396,1043 1335,1130 1426,1130"/>
-            <zone xml:id="f21v09_i_baron" points="1257,986 1257,1060 1548,1039 1526,947"/>
+            <zone xml:id="f21v09_i_baron" points="1257,986 1257,1060 1548,1039 1526,947"/>
             <zone xml:id="f21v09_i_vieilles_add" points="505,1600 500,1695 761,1678 787,1586"/>
             <zone xml:id="f21v09_i_vieilles_del" points="1648,1573 1652,1713 2105,1700 2131,1569"/>
             <zone xml:id="f21v09_i_metamark02" points="474,1691 431,1804 540,1808"/>
@@ -36,13 +36,13 @@
             <zone xml:id="f21v09_i_aussans_undo" points="2213,1791 2200,1865 1752,1860 1757,1821"/>
             <zone xml:id="f21v09_i_aussans" points="1826,1756 1779,1839 2192,1808 2170,1721"/>
             <zone xml:id="f21v09_i_et_Montalcino" points="26,869 22,1000 1700,869 1696,786"/>
-            <zone xml:id="f21v09_i_et_Mole" points="1592,1969 1579,2047 1944,2026 1926,1921"/>
+            <zone xml:id="f21v09_i_et_Mole" points="1592,1969 1579,2047 1944,2026 1926,1921"/>
             <zone xml:id="f21v09_i_qui_qui" points="1783,2030 1752,2191 2548,2095 2535,1969"/>
             <zone xml:id="f21v09_i_a_grossetto" points="2105,1939 2105,2026 2465,1991 2457,1900"/>
         </surface>
         <surface>
             <graphic url="f21v09.jpg"/>
-            <zone xml:id="f21v09_i_et_Mole" points="1592,1969 1579,2047 1944,2026 1926,1921"/>
+            <zone xml:id="f21v09_i_et_Mole" points="1592,1969 1579,2047 1944,2026 1926,1921"/>
             <zone xml:id="f21v09_i_qui_qui" points="1783,2030 1752,2191 2548,2095 2535,1969"/>
             <zone xml:id="f21v09_i_a_grossetto" points="2105,1939 2105,2026 2465,1991 2457,1900"/>
         </surface>
