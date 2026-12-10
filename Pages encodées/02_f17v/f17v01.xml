@@ -35,14 +35,6 @@
          <zone xml:id="f17v01_i_Cauna" lry="730" lrx="1011" uly="585" ulx="697"/>
          <zone xml:id="f17v01_i_a_ieunesse" lry="1318" lrx="688" uly="450" ulx="3"/>
       </surface>
-      <!--      surface ci-dessous à supprimer (vise à pallier le bug de connexion d'oXygen à Gallica)-->
-      <surface>
-         <graphic url="f17v01.jpg"/>
-         <zone xml:id="f17v01_i_Mon_pere" lry="559" lrx="1170" uly="379" ulx="720"/>
-         <zone xml:id="f17v01_i_une_de" lry="524" lrx="3047" uly="362" ulx="1800"/>
-         <zone xml:id="f17v01_i_Cauna" lry="730" lrx="1011" uly="585" ulx="697"/>
-         <zone xml:id="f17v01_i_a_ieunesse" lry="1318" lrx="688" uly="450" ulx="3"/>
-      </surface>
    </facsimile>
    <text>
       <body>

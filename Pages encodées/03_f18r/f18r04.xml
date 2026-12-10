@@ -28,12 +28,6 @@
             <zone xml:id="f18r04_i_home" lry="600" lrx="2526" uly="507" ulx="2298"/>
             <zone xml:id="f18r04_i_scauant" lry="909" lrx="322" uly="794" ulx="76"/>
         </surface>
-        <surface>
-            <graphic url="f18r04.jpg"/>
-            <zone xml:id="f18r04_i_ieune_home" lry="686" lrx="1274" uly="547" ulx="711"/>
-            <zone xml:id="f18r04_i_home" lry="600" lrx="2526" uly="507" ulx="2298"/>
-            <zone xml:id="f18r04_i_scauant" lry="909" lrx="322" uly="794" ulx="76"/>
-        </surface>
     </facsimile>
     <text>
         <body>

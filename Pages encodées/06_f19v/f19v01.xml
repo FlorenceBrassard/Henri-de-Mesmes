@@ -22,7 +22,7 @@
     <facsimile>
         <surface>
             <graphic
-                url="https://gallica.bnf. fr/iiif/ark:/12148/btv1b525191290/f44/880,473,2652,869/full/0/default.jpg"/>
+                url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f44/880,473,2652,869/full/0/default.jpg"/>
             <zone xml:id="f19v01_i_et1" points="2122,332 2118,409 2236,409 2245,305"/>
             <zone xml:id="f19v01_i_et_celebrité" points="2627,164 2627,382 1963,300 1959,232"/>
             <zone xml:id="f19v01_i_et2" points="13,537 4,673 118,673 118,550"/>

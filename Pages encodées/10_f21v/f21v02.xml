@@ -43,18 +43,6 @@
             <zone xml:id="f21v02_i_mais_et" lry="915" lrx="2748" uly="772" ulx="2141"/>
             <zone xml:id="f21v02_i_toustefois" lry="791" lrx="2748" uly="702" ulx="2571"/>
         </surface>
-        <surface>
-            <graphic url="f21v02.jpg"/>
-            <zone xml:id="f21v02_i_souuerain" lry="362" lrx="1505" uly="230" ulx="992"/>
-            <zone xml:id="f21v02_i_le_et" lry="250" lrx="1302" uly="142" ulx="800"/>
-            <zone xml:id="f21v02_i_Cest" lry="272" lrx="807" uly="182" ulx="635"/>
-            <zone xml:id="f21v02_i_vil" lry="900" lrx="1805" uly="812" ulx="1659"/>
-            <zone xml:id="f21v02_i_profit" lry="900" lrx="2105" uly="803" ulx="1831"/>
-            <zone xml:id="f21v02_i_mais" lry="900" lrx="2400" uly="793" ulx="2155"/>
-            <zone xml:id="f21v02_i_gros" lry="905" lrx="2748" uly="786" ulx="2412"/>
-            <zone xml:id="f21v02_i_mais_et" lry="915" lrx="2748" uly="772" ulx="2141"/>
-            <zone xml:id="f21v02_i_toustefois" lry="791" lrx="2748" uly="702" ulx="2571"/>
-        </surface>
     </facsimile>
     <text>
         <body>

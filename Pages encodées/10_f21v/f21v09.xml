@@ -41,12 +41,6 @@
             <zone xml:id="f21v09_i_a_grossetto" points="2105,1939 2105,2026 2465,1991 2457,1900"/>
         </surface>
         <surface>
-            <graphic url="f21v09.jpg"/>
-            <zone xml:id="f21v09_i_et_Mole" points="1592,1969 1579,2047 1944,2026 1926,1921"/>
-            <zone xml:id="f21v09_i_qui_qui" points="1783,2030 1752,2191 2548,2095 2535,1969"/>
-            <zone xml:id="f21v09_i_a_grossetto" points="2105,1939 2105,2026 2465,1991 2457,1900"/>
-        </surface>
-        <surface>
             <graphic
                 url="https://api.nakala.fr/iiif/10.34847/nkl.06f8isr5/07e7823f408c01df48a97c5033c5d3185c9ee60d/116,2567,1494,1104/full/0/default.jpg"/>
             <zone xml:id="f21v09_i_por_marem" lry="642" lrx="1332" uly="310" ulx="333"/>

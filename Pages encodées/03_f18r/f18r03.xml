@@ -28,10 +28,6 @@
          <zone xml:id="f18r03_i_de_temps" points="58,515 58,639 600,623 596,512"/>
          <zone xml:id="f18r03_i_dame_Hennequin" lry="312" lrx="1792" uly="150" ulx="647"/>
       </surface>
-      <surface>
-         <graphic url="f18r03.jpg"/>
-         <zone xml:id="f18r03_i_dame_Hennequin" lry="312" lrx="1792" uly="150" ulx="647"/>
-      </surface>
    </facsimile>
    <text>
       <body>

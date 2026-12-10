@@ -32,9 +32,6 @@
             <zone xml:id="f21v08_i_au_et" points="1100,474 1100,574 1813,526 1805,418"/>
             <zone xml:id="f21v08_i_que_auoient" points="1531,674 2457,640 2470,735 1531,818"/>
             <zone xml:id="f21v08_i_par_espaignols" points="492,974 465,1140 1452,1057 1461,918"/>
-        </surface>
-        <surface>
-            <graphic url="f21v08.jpg"/>
             <zone xml:id="f21v08_i_viceroy" lry="183" lrx="2460" uly="86" ulx="2090"/>
             <zone xml:id="f21v08_i_lieut_Roy" points="2130,13 2127,13 2114,113 2544,77 2534,10"/>
             <zone xml:id="f21v08_i_Monluc" lry="120" lrx="2030" uly="27" ulx="1700"/>

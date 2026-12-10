@@ -31,12 +31,6 @@
          <zone xml:id="f17v05_i_jugement_fus" points="67,305 62,405 2338,310 2324,176"/>
       </surface>
       <surface>
-         <graphic url="f17v05.jpg"/>
-         <zone xml:id="f17v05_i_Je_matin" points="62,391 2281,286 2281,624 24,686"/>
-         <zone xml:id="f17v05_i_mais_ce" points="967,72 2472,5 2481,176 957,243"/>
-         <zone xml:id="f17v05_i_jugement_fus" points="67,305 62,405 2338,310 2324,176"/>
-      </surface>
-      <surface>
          <graphic
             url="https://api.nakala.fr/iiif/10.34847/nkl.fbb3jw1m/78d4a6d6c0d4b99210b68eeb9f5ec952e5fcb307/0,1756,1986,1480/full/0/default.jpg"/>
          <zone xml:id="f17v05_i_conceu_1531" points="410,470 393,1343 1816,1316 1813,453"/>

@@ -36,10 +36,6 @@
             <zone xml:id="f19v08_i_office_ieu" points="695,614 691,800 2253,676 2238,547"/>
             <zone xml:id="f19v08_i_pour_fer" points="2095,347 2100,452 2595,409 2610,300"/>
             <zone xml:id="f19v08_i_bertrandy" points="695,495 695,657 1086,647 1086,490"/>
-        </surface>
-        <surface>
-            <graphic url="f19v08.jpg"/>
-            <zone xml:id="f19v08_i_pour_son" points="1110,495 2705,361 2724,523 1091,642"/>
             <zone xml:id="f19v08_i_office" lry="790" lrx="957" uly="666" ulx="691"/>
         </surface>
         <surface>

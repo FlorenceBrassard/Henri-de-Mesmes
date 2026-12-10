@@ -29,10 +29,6 @@
             <zone xml:id="f18r08_i_neantmoins" points="1775,230 1775,345 2390,340 2390,225"/>
             <zone xml:id="f18r08_i_la_college" lry="415" lrx="1380" uly="225" ulx="615"/>
         </surface>
-        <surface>
-            <graphic url="f18r08.jpg"/>
-            <zone xml:id="f18r08_i_la_college" lry="415" lrx="1380" uly="225" ulx="615"/>
-        </surface>
     </facsimile>
     <text>
         <body>

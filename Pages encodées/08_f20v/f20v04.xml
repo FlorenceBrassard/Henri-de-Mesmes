@@ -33,13 +33,6 @@
             <zone xml:id="f20v04_i_essay01" lry="577" lrx="655" uly="455" ulx="450"/>
         </surface>
         <surface>
-            <graphic url="f20v04a.jpg"/>
-            <zone xml:id="f20v04_i_me_de" points="1106,267 1096,397 2410,340 2406,234"/>
-            <zone xml:id="f20v04_i_maimer" lry="633" lrx="946" uly="520" ulx="484"/>
-            <zone xml:id="f20v04_i_gouster" lry="333" lrx="2705" uly="205" ulx="2428"/>
-            <zone xml:id="f20v04_i_essay01" lry="577" lrx="655" uly="455" ulx="450"/>
-        </surface>
-        <surface>
             <graphic
                 url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f47/267,311,3490,2182/full/0/default.jpg"/>
             <zone xml:id="f20v04_i_metamark2" lry="1300" lrx="2162" uly="1222" ulx="2055"/>
@@ -51,14 +44,6 @@
             <zone xml:id="f20v04_i_t_ent" points="2448,1000 2448,1117 2671,1117 2659,988"/>
             <zone xml:id="f20v04_i_metamark3" points="748,1782 677,1912 824,1912"/>
             <zone xml:id="f20v04_i_de_mon" points="995,1700 995,1806 742,1812 742,1706"/>
-            <zone xml:id="f20v04_i_den_pays" lry="1017" lrx="2671" uly="862" ulx="1515"/>
-            <zone xml:id="f20v04_i_Pour_essay" lry="941" lrx="1848" uly="788" ulx="914"/>
-            <zone xml:id="f20v04_i_signée_bourdin" lry="335" lrx="2577" uly="161" ulx="1689"/>
-            <zone xml:id="f20v04_i_du" lry="570" lrx="753" uly="432" ulx="380"/>
-            <zone xml:id="f20v04_i_zone_blanc" lry="536" lrx="1448" uly="406" ulx="753"/>
-        </surface>
-        <surface>
-            <graphic url="f20v04b.jpg"/>
             <zone xml:id="f20v04_i_den_pays" lry="1017" lrx="2671" uly="862" ulx="1515"/>
             <zone xml:id="f20v04_i_Pour_essay" lry="941" lrx="1848" uly="788" ulx="914"/>
             <zone xml:id="f20v04_i_signée_bourdin" lry="335" lrx="2577" uly="161" ulx="1689"/>

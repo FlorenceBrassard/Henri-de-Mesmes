@@ -35,13 +35,6 @@
             <zone xml:id="f23r01_i_quand_il" lry="474" lrx="758" uly="382" ulx="392"/>
             <zone xml:id="f23r01_i_quil" points="616,450 604,536 782,526 776,428"/>
         </surface>
-        <surface>
-            <graphic url="f23r01.jpg"/>
-            <zone xml:id="f23r01_i_en" lry="427" lrx="2916" uly="308" ulx="2760"/>
-            <zone xml:id="f23r01_i_son_sang" lry="622" lrx="1753" uly="490" ulx="43"/>
-            <zone xml:id="f23r01_i_quand_il" lry="474" lrx="758" uly="382" ulx="392"/>
-            <zone xml:id="f23r01_i_quil" points="616,450 604,536 782,526 776,428"/>
-        </surface>
     </facsimile>
     <text>
         <body>

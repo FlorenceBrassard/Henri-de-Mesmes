@@ -27,11 +27,6 @@
             <zone xml:id="f22v01_i_sa_femme" points="2516,101 2483,188 2788,188 2791,123"/>
             <zone xml:id="f22v01_i_qui_Guiene" points="58,330 50,392 2618,330 2620,255"/>
         </surface>
-        <surface>
-            <graphic url="f22v01.jpg"/>
-            <zone xml:id="f22v01_i_sa_femme" points="2516,101 2483,188 2788,188 2791,123"/>
-            <zone xml:id="f22v01_i_qui_Guiene" points="58,330 50,392 2618,330 2620,255"/>
-        </surface>
     </facsimile>
     <text>
         <body>

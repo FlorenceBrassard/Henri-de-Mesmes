@@ -22,7 +22,7 @@
     <facsimile>
         <surface>
             <graphic
-                url="https://gallica.bnf. fr/iiif/ark:/12148/btv1b525191290/f44/988,3837,2609,1927/full/0/default.jpg"/>
+                url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f44/988,3837,2609,1927/full/0/default.jpg"/>
             <zone xml:id="f19v09_i_metamark_bon" lry="504" lrx="2600" uly="223" ulx="2414"/>
         </surface>
     </facsimile>

@@ -29,14 +29,6 @@
             <zone xml:id="f23v03_i_ores_lapportay" lry="709" lrx="2734" uly="524" ulx="86"/>
             <zone xml:id="f23v03_i_la_lire" lry="838" lrx="643" uly="690" ulx="100"/>
         </surface>
-        <surface>
-            <graphic url="f23v03.jpg"/>
-            <zone xml:id="f23v03_i_luy_voiage" points="48,133 48,233 1119,181 1124,119"/>
-            <zone xml:id="f23v03_i_il_alieurs" points="2057,14 2015,124 2724,119 2715,19"/>
-            <zone xml:id="f23v03_i_laquelle_suyuie" lry="547" lrx="2729" uly="426" ulx="517"/>
-            <zone xml:id="f23v03_i_ores_lapportay" lry="709" lrx="2734" uly="524" ulx="86"/>
-            <zone xml:id="f23v03_i_la_lire" lry="838" lrx="643" uly="690" ulx="100"/>
-        </surface>
     </facsimile>
     <text>
         <body>

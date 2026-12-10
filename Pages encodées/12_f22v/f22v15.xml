@@ -29,14 +29,6 @@
             <zone xml:id="f22v15_i_quand_sang" lry="209" lrx="2795" uly="119" ulx="1919"/>
             <zone xml:id="f22v15_i_et_seoir" lry="461" lrx="867" uly="333" ulx="40"/>
         </surface>
-        <surface>
-            <graphic url="f22v15.jpg"/>
-            <zone xml:id="f22v15_i_souuent" lry="157" lrx="1667" uly="50" ulx="1209"/>
-            <zone xml:id="f22v15_i_ce_acoustumé" lry="328" lrx="2775" uly="197" ulx="1971"/>
-            <zone xml:id="f22v15_i_seul" lry="228" lrx="1533" uly="128" ulx="1333"/>
-            <zone xml:id="f22v15_i_quand_sang" lry="209" lrx="2795" uly="119" ulx="1919"/>
-            <zone xml:id="f22v15_i_et_seoir" lry="461" lrx="867" uly="333" ulx="40"/>
-        </surface>
     </facsimile>
     <text>
         <body>

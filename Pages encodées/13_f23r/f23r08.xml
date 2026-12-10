@@ -36,13 +36,6 @@
             <zone xml:id="f23r08_i_vacation_des" points="2537,150 2537,220 1532,290 1517,215"/>
             <zone xml:id="f23r08_i_orage_public" lry="705" lrx="1432" uly="565" ulx="902"/>
         </surface>
-        <surface>
-            <graphic url="f23r08.jpg"/>
-            <zone xml:id="f23r08_i_occupation_aux" lry="379" lrx="2058" uly="268" ulx="1471"/>
-            <zone xml:id="f23r08_i_lres" lry="337" lrx="2268" uly="231" ulx="2063"/>
-            <zone xml:id="f23r08_i_vacation_des" points="2537,150 2537,220 1532,290 1517,215"/>
-            <zone xml:id="f23r08_i_orage_public" lry="705" lrx="1432" uly="565" ulx="902"/>
-        </surface>
     </facsimile>
     <text>
         <body>

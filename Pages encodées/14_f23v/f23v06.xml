@@ -35,16 +35,6 @@
             <zone xml:id="f23v06_i_plus" points="560,205 525,385 777,315 775,252"/>
             <zone xml:id="f23v06_i_il_contanté" points="787,217 1572,165 1552,285 780,325"/>
         </surface>
-        <surface>
-            <graphic url="f23v06.jpg"/>
-            <zone xml:id="f23v06_i_datendre_loffice" lry="281" lrx="2555" uly="190" ulx="1569"/>
-            <zone xml:id="f23v06_i_de_des" lry="277" lrx="2730" uly="165" ulx="2560"/>
-            <zone xml:id="f23v06_i_reqtes" lry="492" lrx="430" uly="337" ulx="65"/>
-            <zone xml:id="f23v06_i_cependant" lry="227" lrx="2010" uly="142" ulx="1655"/>
-            <zone xml:id="f23v06_i_de_celuy" lry="227" lrx="2317" uly="120" ulx="2015"/>
-            <zone xml:id="f23v06_i_plus" points="560,205 525,385 777,315 775,252"/>
-            <zone xml:id="f23v06_i_il_contanté" points="787,217 1572,165 1552,285 780,325"/>
-        </surface>
     </facsimile>
     <text>
         <body>

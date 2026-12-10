@@ -35,12 +35,6 @@
             <zone xml:id="f17v03_i_collegue_faisoient" points="2814,14 2824,719 2319,662 2153,95"/>
             <zone xml:id="f17v03_i_compaignon" lry="114" lrx="2795" uly="7" ulx="2445"/>
         </surface>
-        <surface>
-            <graphic url="f17v03.jpg"/>
-            <zone xml:id="f17v03_i_et_escrits" lry="400" lrx="2272" uly="272" ulx="1264"/>
-            <zone xml:id="f17v03_i_collegue_faisoient" points="2814,14 2824,719 2319,662 2153,95"/>
-            <zone xml:id="f17v03_i_compaignon" lry="114" lrx="2795" uly="7" ulx="2445"/>
-        </surface>
     </facsimile>
     <text>
         <body>

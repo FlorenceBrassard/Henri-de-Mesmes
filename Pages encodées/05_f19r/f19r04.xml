@@ -32,15 +32,9 @@
             <zone xml:id="f19r04_i_metamark2" points="1448,630 1448,717 1556,717 1565,635"/>
             <zone xml:id="f19r04_i_vn_musique" lry="374" lrx="783" uly="257" ulx="48"/>
         </surface>
-        <surface>
-            <graphic url="f19r04.jpg"/>
-            <zone xml:id="f19r04_i_vn_musique" lry="374" lrx="783" uly="257" ulx="48"/>
-        </surface>
-        <surface xml:id="f19r04_i_le_faber">
             <graphic
                 url="https://api.nakala.fr/iiif/10.34847/nkl.bb242t64/40f6781aeeebd54fbd8c946df86d28b38d7944d5/63,12,1842,3768/full/0/default.jpg"
             />
-        </surface>
     </facsimile>
     <text>
         <body>

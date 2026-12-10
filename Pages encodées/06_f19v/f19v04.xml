@@ -35,12 +35,6 @@
             <zone xml:id="f19v04_i_auec_escole" points="2008,8 2026,135 2478,113 2469,0"/>
         </surface>
         <surface>
-            <graphic url="f19v04.jpg"/>
-            <zone xml:id="f19v04_i_voulut" lry="287" lrx="1317" uly="181" ulx="1016"/>
-            <zone xml:id="f19v04_i_assista" lry="256" lrx="1782" uly="146" ulx="1459"/>
-            <zone xml:id="f19v04_i_auec_escole" points="2008,8 2026,135 2478,113 2469,0"/>
-        </surface>
-        <surface>
             <graphic
                 url="https://api.nakala.fr/iiif/10.34847/nkl.9fa2jq5c/a4ce14589ea7626a14de803933b93489d8f24c92/12,533,1547,818/full/0/default.jpg"/>
             <zone xml:id="f19v04_i_a_pere" points="1484,534 1471,800 731,777 752,498"/>

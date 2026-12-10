@@ -37,11 +37,6 @@
             <zone xml:id="f21r01_i_pour_feu" points="580,775 575,1115 0,1105 -5,765"/>
             <zone xml:id="f21r01_i_mais_vain" points="1566,95 1572,200 2694,139 2678,11"/>
             <zone xml:id="f21r01_i_au_contre" lry="278" lrx="3116" uly="133" ulx="2506"/>
-        </surface>
-        <surface>
-            <graphic url="f21r01.jpg"/>
-            <zone xml:id="f21r01_i_mais_vain" points="1566,95 1572,200 2694,139 2678,11"/>
-            <zone xml:id="f21r01_i_au_contre" lry="278" lrx="3116" uly="133" ulx="2506"/>
             <zone xml:id="f21r01_i_resolu_des" points="1507,275 1500,367 2617,315 2522,185"/>
             <zone xml:id="f21r01_i_colonois_ligue" points="597,477 1392,437 1392,527 585,590"/>
         </surface>

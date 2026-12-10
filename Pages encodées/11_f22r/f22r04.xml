@@ -49,17 +49,13 @@
             <zone xml:id="f22r04_i_au_public" lry="968" lrx="2879" uly="826" ulx="2242"/>
         </surface>
         <surface>
-            <graphic url="f22r04.jpg"/>
-            <zone xml:id="f22r04_i_au_public" lry="968" lrx="2879" uly="826" ulx="2242"/>
-        </surface>
-        <surface>
             <graphic url=""/>
             <!--                Ajouter une photo [À PRENDRE] de la marge de gauche c'est-à-dire_soir ; nécessaire notamment pour facs incomplet-->
         </surface>
         <surface>
             <graphic
                 url="https://api.nakala.fr/iiif/10.34847/nkl.78dchd97/9cc1504f71b0200443f9176256c7dc295e1a58cb/828,754,1587,3122/full/0/default.jpg"/>
-            <zone xml:id="f22r04_i_aussy_1557" points="142,142 42,3058 1559,2900 1584,-8"/>
+            <zone xml:id="f22r04_i_aussy_1557" points="142,142 42,3058 1559,2900 1584,-8"/>
         </surface>
     </facsimile>
     <text>

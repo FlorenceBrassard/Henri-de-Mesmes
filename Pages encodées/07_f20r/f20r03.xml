@@ -35,12 +35,6 @@
             <zone xml:id="f20r03_i_la_suruiuance" lry="416" lrx="2352" uly="276" ulx="1456"/>
         </surface>
         <surface>
-            <graphic url="f20r03.jpg"/>
-            <zone xml:id="f20r03_i_XVI_Januier" lry="384" lrx="1100" uly="188" ulx="288"/>
-            <zone xml:id="f20r03_i_1552" points="1080,108 1084,204 1340,192 1340,100"/>
-            <zone xml:id="f20r03_i_la_suruiuance" lry="416" lrx="2352" uly="276" ulx="1456"/>
-        </surface>
-        <surface>
             <graphic
                 url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f46/869,421,2702,2813/full/0/default.jpg"/>
             <zone xml:id="f20r03_i_metamark1" points="113,281 54,418 227,400"/>
@@ -57,10 +51,6 @@
             <zone xml:id="f20r03_i_ez_u" points="2095,1500 2095,1504 2054,1650 2200,1640 2200,1504"/>
             <zone xml:id="f20r03_i_pais" points="2254,1504 2195,1668 2495,1677 2495,1522"/>
             <zone xml:id="f20r03_i_limosin" points="218,1790 204,1954 595,1922 600,1786"/>
-            <zone xml:id="f20r03_i_naiant_ans" points="2100,295 2113,509 2686,545 2682,277"/>
-        </surface>
-        <surface>
-            <graphic url="f20r03b.jpg"/>
             <zone xml:id="f20r03_i_naiant_ans" points="2100,295 2113,509 2686,545 2682,277"/>
         </surface>
     </facsimile>

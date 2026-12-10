@@ -31,14 +31,6 @@
          <zone xml:id="f21r03_i_touts_depuys" points="2790,357 2800,1352 2095,1371 1928,395"/>
          <zone xml:id="f21r03_i_le_strozzi" points="2324,552 2309,661 2800,638 2795,566"/>
       </surface>
-      <surface>
-         <graphic url="f21r03.jpg"/>
-         <zone xml:id="f21r03_i_lyon" lry="209" lrx="1086" uly="74" ulx="888"/>
-         <zone xml:id="f21r03_i_ferrare" lry="457" lrx="381" uly="317" ulx="7"/>
-         <zone xml:id="f21r03_i_au_passage" lry="204" lrx="1848" uly="42" ulx="1324"/>
-         <zone xml:id="f21r03_i_touts_depuys" points="2790,357 2800,1352 2095,1371 1928,395"/>
-         <zone xml:id="f21r03_i_le_strozzi" points="2324,552 2309,661 2800,638 2795,566"/>
-      </surface>
    </facsimile>
    <text>
       <body>

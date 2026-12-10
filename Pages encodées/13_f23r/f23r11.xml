@@ -25,11 +25,6 @@
                 url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f51/724,4373,3084,754/full/0/default.jpg"/>
             <zone xml:id="f23r11_i_ou_pibrac" points="616,147 606,231 3016,132 3011,79"/>
             <zone xml:id="f23r11_i_remis_employ" points="2477,137 2482,190 3012,200 3012,147"/>
-            <surface>
-                <graphic url="f23r11.jpg"/>
-                <zone xml:id="f23r11_i_ou_pibrac" points="616,147 606,231 3016,132 3011,79"/>
-                <zone xml:id="f23r11_i_remis_employ" points="2477,137 2482,190 3012,200 3012,147"/>
-            </surface>
         </surface>
     </facsimile>
     <text>

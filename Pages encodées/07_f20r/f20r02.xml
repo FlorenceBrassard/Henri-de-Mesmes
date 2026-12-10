@@ -52,7 +52,7 @@
             <zone xml:id="f20r02_i_l1" points="1692,1902 1650,2035 1717,2037 1725,1892"/>
             <zone xml:id="f20r02_i_dre" points="1795,1895 1777,2017 1872,2020 1872,1900"/>
             <zone xml:id="f20r02_i_desdaigner_moy" points="515,1847 515,1942 2422,1832 2407,1730"/>
-            <zone xml:id="f20r02_i_tellement_me" points="502,1985 507,2110 1505,2037 1507,1927"/>
+            <zone xml:id="f20r02_i_tellement_me" points="502,1985 507,2110 1505,2037 1507,1927"/>
             <zone xml:id="f20r02_i_lendemain1" points="1198,2602 1198,2726 1656,2684 1658,2572"/>
             <zone xml:id="f20r02_i_lendemain2" points="510,2862 510,3028 1142,2962 1124,2862"/>
             <zone xml:id="f20r02_i_metamark06" points="1360,2766 1360,2856 1486,2846 1476,2763"/>
@@ -65,13 +65,6 @@
             <zone xml:id="f20r02_i_auec_destre" points="1506,2805 1465,2941 2500,2882 2477,2735"/>
             <zone xml:id="f20r02_i_examiné_qlq" points="547,3029 2618,2876 2571,3194 471,3370"/>
             <zone xml:id="f20r02_i_opinion_examiner" points="400,3341 441,3799 3176,3717 2876,3182"/>
-            <zone xml:id="f20r02_i_et_examen" lry="2841" lrx="2082" uly="2720" ulx="1467"/>
-            <zone xml:id="f20r02_i_receurent_examen" lry="3282" lrx="2183" uly="3112" ulx="885"/>
-            <zone xml:id="f20r02_i_la_mon" points="559,2547 2571,2429 2571,2582 512,2700"/>
-            <zone xml:id="f20r02_i_beau_pere" lry="2859" lrx="1111" uly="2720" ulx="532"/>
-        </surface>
-        <surface>
-            <graphic url="f20r02.jpg"/>
             <zone xml:id="f20r02_i_et_examen" lry="2841" lrx="2082" uly="2720" ulx="1467"/>
             <zone xml:id="f20r02_i_receurent_examen" lry="3282" lrx="2183" uly="3112" ulx="885"/>
             <zone xml:id="f20r02_i_la_mon" points="559,2547 2571,2429 2571,2582 512,2700"/>

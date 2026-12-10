@@ -24,18 +24,15 @@
          <graphic
             url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b525191290/f49/804,3125,3061,1019/full/0/default.jpg"/>
          <zone xml:id="f22r05_i_s_yuy" points="2700,11 2616,169 2916,206 2926,21"/>
-         <zone xml:id="f22r05_i_por_suyuy" points="20,322 15,564 689,437 715,290"/>
+         <zone xml:id="f22r05_i_por_suyuy" points="20,322 15,564 689,437 715,290"/>
          <zone xml:id="f22r05_i_metamark01" points="663,569 595,653 747,648"/>
          <zone xml:id="f22r05_i_le" points="610,427 731,416 731,527 579,542"/>
-         <zone xml:id="f22r05_i_metamark02" points="1426,637 1337,748 1505,737"/>
+         <zone xml:id="f22r05_i_metamark02" points="1426,637 1337,748 1505,737"/>
          <zone xml:id="f22r05_i_depuys_acordée" points="1352,527 1316,663 1910,595 1900,506"/>
          <zone xml:id="f22r05_i_metamark03" points="1422,837 1347,950 1477,947"/>
-         <zone xml:id="f22r05_i_et_luy" points="1607,677 1527,820 2787,752 2760,615"/>
-      </surface>
-      <surface>
-         <graphic url="f22r05.jpg"/>
-         <zone xml:id="f22r05_i_et_p" points="1337,721 1342,832 1574,795 1584,706"/>
-         <zone xml:id="f22r05_i_Et_le" points="1589,711 1589,800 1789,774 1779,684"/>
+         <zone xml:id="f22r05_i_et_luy" points="1607,677 1527,820 2787,752 2760,615"/>
+         <zone xml:id="f22r05_i_et_p" points="1337,721 1342,832 1574,795 1584,706"/>
+         <zone xml:id="f22r05_i_Et_le" points="1589,711 1589,800 1789,774 1779,684"/>
          <zone xml:id="f22r05_i_la" lry="516" lrx="3021" uly="353" ulx="2816"/>
          <zone xml:id="f22r05_i_resiouissance_pais" points="42,663 1421,616 1405,732 58,848"/>
          <zone xml:id="f22r05_i_bien" points="1789,706 1774,763 1931,763 1926,706"/>

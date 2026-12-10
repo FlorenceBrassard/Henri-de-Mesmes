@@ -26,11 +26,6 @@
             <zone xml:id="f23v11_i_autres" points="441,423 773,391 768,482 436,482"/>
             <zone xml:id="f23v11_i_moindres" points="436,350 436,437 764,409 764,341"/>
         </surface>
-        <surface>
-            <graphic url="f23v11.jpg"/>
-            <zone xml:id="f23v11_i_autres" points="441,423 773,391 768,482 436,482"/>
-            <zone xml:id="f23v11_i_moindres" points="436,350 436,437 764,409 764,341"/>
-        </surface>
     </facsimile>
     <text>
         <body>

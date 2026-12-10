@@ -39,14 +39,6 @@
          <zone xml:id="f21r02_i_1556" lry="1110" lrx="390" uly="950" ulx="85"/>
          <zone xml:id="f21r02_i_grosse" points="430,1090 420,1265 795,1225 780,1060"/>
       </surface>
-      <surface>
-         <graphic url="f21r02.jpg"/>
-         <zone/>
-         <zone xml:id="f21r02_i_afers_destat" points="85,580 715,550 710,765 30,795"/>
-         <zone xml:id="f21r02_i_conseil_estroit" lry="685" lrx="1640" uly="520" ulx="885"/>
-         <zone xml:id="f21r02_i_1556" lry="1110" lrx="390" uly="950" ulx="85"/>
-         <zone xml:id="f21r02_i_grosse" points="430,1090 420,1265 795,1225 780,1060"/>
-      </surface>
    </facsimile>
    <text>
       <body>

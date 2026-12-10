@@ -37,14 +37,6 @@
          />
       </surface>
       <surface>
-         <graphic url="f19r06.jpg"/>
-         <zone xml:id="f19r06_i_catedran" lry="435" lrx="2325" uly="285" ulx="1810"/>
-         <zone xml:id="f19r06_i_sens_catedran" points="1445,510 2070,505 2070,605 1390,640"/>
-         <zone xml:id="f19r06_i_entre_ieunes_du" lry="1405" lrx="340" uly="1290" ulx="200"/>
-         <zone xml:id="f19r06_i_point_entre_pibrac_apres" lry="1485" lrx="280" uly="1405" ulx="195"
-         />
-      </surface>
-      <surface>
          <graphic
             url="https://api.nakala.fr/iiif/10.34847/nkl.6eee7uof/88c70303c0a7b4a4836de10e92b119ec12101284/65,1775,1151,1870/full/0/default.jpg"/>
          <zone xml:id="f19r06_i_en_temps" points="229,59 -11,1653 1164,1612 958,12"/>
